@@ -1,0 +1,270 @@
+:root{
+    --brand: #4325d0;
+    --brand-light: #e8e8ff;
+    --dark: #111638;
+    --white: #ffffff;
+    --gray: #555b70;
+    --background: #f8f9ff;
+
+    --space: 20px;
+    --radius: 12px;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    background-color: var(--white);
+}
+
+section{
+    padding: 60px 5%;
+}
+
+h2{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.header{
+    background-color: var(--white);
+    padding: 18px 5%;
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--brand);
+}
+
+.navigation{
+    display: flex;
+    gap: 35px;
+}
+
+.navigation a{
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation a:hover{
+    color: var(--brand);
+}
+
+.hero{
+    background: linear-gradient(120deg, #e9e8ff,  #f8f9ff);
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    min-height: 380px;
+}
+
+.hero-content{
+    flex: 1;
+}
+
+.hero-content h1{
+    font-size: 48px;
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: var(--gray);
+    line-height: 1.6;
+}
+
+.hero-image img{
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
+
+.hero-buttons{
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.btn{
+    display: inline-block;
+    padding: 13px 25px;
+    background-color: var(--brand);
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 25px;
+    border: 2px solid var(--brand);
+    transition: 0.3s;
+}
+
+
+.btn:hover{
+    background-color: var(--dark);
+    border-color: var(--dark);
+    color: white;
+}
+
+.features{
+   background-color: var(--white); 
+
+}
+
+.feature-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: var(--space);
+}
+
+.feature-card{
+    background-color: var(--brand-light);
+    padding: 25px;
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    transition: 0.3s;
+}
+
+.feature-card:hover{
+    transform: translateY(-5px);
+}
+
+.feature-card span{
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--brand);
+}
+
+.feature-card h3{
+    font-size: 20px;
+}
+
+.feature-card p{
+    color: var(--gray);
+    line-height: 1.5;
+}
+
+.products{
+    background-color: var(--background);
+}
+
+.product-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap:var(--space);
+}
+
+.product-card{
+    background-color: var(--white);
+    padding:25px ;
+    border: 1px solid #e0e0f5 ;
+    border-radius: var(--radius);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.product-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(67, 37, 208, 0.15);
+}
+
+.product-card h3{
+    color: var(--brand);
+    font-size: 19px;
+}
+
+.product-card p{
+    color: var(--gray);
+    list-style: 1.5;
+}
+
+.footer{
+    background-color: var(--dark);
+    color: var(--white);
+    padding: 45px 5% 15px;
+}
+
+.footer-container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 30px;
+}
+
+.footer-container h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-container p{
+    line-height: 1.5;
+}
+
+.footer-container a{
+    display: block;
+    text-decoration: none;
+    color: var(--white);
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.footer-container a:hover{
+    color:#a9a0ff;
+}
+
+.copyright{
+    text-align: center;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+    margin-top: 35px;
+}
+
+@media(max-width:900px){
+    .header{
+        flex-wrap: wrap;
+        gap:15px;
+    }
+
+    .navigation {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .hero{
+        flex-direction: column;
+    }
+
+    .hero-content,.hero-image{
+        width: 100%;
+    }
+
+    .hero-content h1{
+        font-size: 35px;
+    }
+
+    .feature-container{
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container{
+        grid-template-columns: 1fr;
+    }
+}
